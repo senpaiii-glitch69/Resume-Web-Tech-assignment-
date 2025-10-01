@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaunak K. - Resume</title>
+  <style>
+    /* ===== General Styles ===== */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(120deg, #eef2f3, #d9e4f5);
+      color: #2c2c2c;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      margin: 0 0 12px 0;
+    }
+
+    a {
+      color: #ff6b6b;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    a:hover {
+      color: #ff4757;
+      text-decoration: underline;
+    }
+
+    /* ===== Header ===== */
+    .header {
+      background: linear-gradient(135deg, #1d2b64, #f8cdda);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      border-bottom-left-radius: 25px;
+      border-bottom-right-radius: 25px;
+    }
+    .header h1 {
+      font-size: 3rem;
+      letter-spacing: 1.5px;
+      animation: fadeInDown 1s ease-in-out;
+    }
+    .header p {
+      font-size: 1.2rem;
+      font-weight: 300;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    /* ===== Container ===== */
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    /* ===== Cards ===== */
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 25px 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+    .card h2 {
+      color: #ff6b6b;
+      border-left: 6px solid #ff6b6b;
+      padding-left: 10px;
+      margin-bottom: 20px;
+    }
+
+    /* ===== Contact Info ===== */
+    .contact {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .contact p {
+      margin: 8px 0;
+    }
+
+    /* ===== Table for Education ===== */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px;
+    }
+    thead {
+      background: #ff6b6b;
+      color: white;
+    }
+    tbody tr:nth-child(even) {
+      background: #f3f3f3;
+    }
+
+    /* ===== Skills Section ===== */
+    .skills ul {
+      list-style: none;
+      padding: 0;
+    }
+    .skills li {
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+    .bar {
+      height: 12px;
+      background: #e0e0e0;
+      border-radius: 6px;
+      overflow: hidden;
+      margin-top: 5px;
+    }
+    .bar span {
+      display: block;
+      height: 100%;
+      border-radius: 6px;
+      background: linear-gradient(90deg, #ff6b6b, #ff9f43);
+      transition: width 1s ease;
+    }
+
+    /* ===== Footer ===== */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background: #2d3436;
+      color: white;
+      margin-top: 40px;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+
+    /* ===== Animations ===== */
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width: 600px) {
+      .contact {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>Shaunak K.</h1>
+    <p>Aspiring Software Developer</p>
+  </header>
+
+  <!-- Container -->
+  <div class="container">
+
+    <!-- Contact Information -->
+    <section class="card">
+      <h2>Contact Information</h2>
+      <div class="contact">
+        <div>
+          <p><strong>Email:</strong> <a href="mailto:shaunakkapoor08@gmail.com">shaunakkapoor08@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+919958129721">+91-9958129721</a></p>
+        </div>
+        <div>
+          <p><strong>LinkedIn:</strong> 
+            <a href="https://www.linkedin.com/in/shaunak-kapoor-a12664349" target="_blank">linkedin.com</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="card">
+      <h2>Education</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Institution</th>
+            <th>Class</th>
+            <th>Percentage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Shanti Gyan International School</td>
+            <td>10th</td>
+            <td>76.8%</td>
+          </tr>
+          <tr>
+            <td>Orchids the International School</td>
+            <td>12th</td>
+            <td>72%</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Skills -->
+    <section class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <ul>
+          <li>
+            HTML - Intermediate
+            <div class="bar"><span style="width:70%;"></span></div>
+          </li>
+          <li>
+            CSS - Novice
+            <div class="bar"><span style="width:40%;"></span></div>
+          </li>
+          <li>
+            JavaScript - Novice
+            <div class="bar"><span style="width:40%;"></span></div>
+          </li>
+          <li>
+            Python - Intermediate
+            <div class="bar"><span style="width:70%;"></span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="card">
+      <h2>Projects</h2>
+      <p>Details of your projects would go here, with clickable links and images for better presentation...</p>
+    </section>
+
+    <!-- About Me -->
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        I have a keen passion for programming and coding, 
+        currently honing my skills in Python, HTML, CSS, JavaScript, and C++. 
+        I consider myself honest in my work and enjoy taking leadership roles in group projects.
+      </p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Shaunak K. | All rights reserved.</p>
+  </footer>
+</body>
+</html>
